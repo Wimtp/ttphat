@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile – Thái Trường Phát</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <style>
+    body { box-sizing: border-box; }
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.85); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .animate-fade-up { animation: fadeInUp .8s ease-out forwards; }
+    .animate-scale { animation: scaleIn .6s ease-out forwards; }
+    .animate-slide-left { animation: slideInLeft .6s ease-out forwards; }
+
+    .delay-100 { animation-delay: .1s }
+    .delay-200 { animation-delay: .2s }
+    .delay-300 { animation-delay: .3s }
+    .delay-400 { animation-delay: .4s }
+
+    .card-hover { transition: all .3s ease }
+    .card-hover:hover { transform: translateY(-6px) }
+  </style>
+</head>
+
+<body class="h-full font-body text-white">
+
+<div class="min-h-screen bg-gradient-to-br from-[#1a1a2e] via-[#16213e] to-[#0f3460]">
+  <div class="max-w-5xl mx-auto px-4 py-12">
+
+    <!-- HEADER -->
+    <header class="text-center mb-16 opacity-0 animate-fade-up">
+      <div class="relative inline-block mb-6 opacity-0 animate-scale delay-100">
+        <div class="w-40 h-40 rounded-full p-1 bg-gradient-to-br from-[#e94560] to-[#ff6b6b]">
+          <div class="w-full h-full rounded-full overflow-hidden bg-[#1a1a2e]">
+            <img src="avatar.jpg" alt="Thái Trường Phát"
+                 class="w-full h-full object-cover object-top">
+          </div>
+        </div>
+      </div>
+
+      <h1 class="font-heading text-4xl sm:text-5xl font-bold mb-3 delay-200 animate-fade-up">
+        Thái Trường Phát
+      </h1>
+
+      <p class="text-xl text-[#e94560] mb-4 delay-300 animate-fade-up">
+        Sinh viên Công nghệ Thông tin – IT Intern
+      </p>
+
+      <p class="max-w-2xl mx-auto text-gray-300 delay-400 animate-fade-up">
+        Sinh viên CNTT mong muốn học hỏi và tích lũy kinh nghiệm thực tế trong
+        môi trường làm việc chuyên nghiệp. Định hướng nâng cao kỹ năng lập trình
+        và phát triển hệ thống, hướng tới trở thành lập trình viên có chuyên môn vững vàng.
+      </p>
+    </header>
+
+    <!-- MAIN -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+      <!-- LEFT -->
+      <div class="lg:col-span-2 space-y-8">
+
+        <!-- ABOUT -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-200 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-4">👋 Giới thiệu</h2>
+          <p class="text-gray-300 leading-relaxed">
+            Tôi là sinh viên ngành Công nghệ Thông tin tại Trường Đại học Nam Cần Thơ.
+            Trong quá trình học tập, tôi được trang bị kiến thức nền tảng về lập trình,
+            cơ sở dữ liệu và thiết kế website. Tôi có tinh thần học hỏi, trách nhiệm
+            và khả năng làm việc nhóm tốt.
+          </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-300 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-6">💻 Kỹ năng</h2>
+
+          <ul class="list-disc list-inside text-gray-300 space-y-2">
+            <li>Kiến thức cơ bản về Công nghệ Thông tin</li>
+            <li>Xây dựng website bằng WordPress</li>
+            <li>Cơ sở dữ liệu: SQL Server / MySQL (cơ bản)</li>
+            <li>Lập trình cơ bản: Java / C# / PHP</li>
+            <li>Sử dụng Word, Excel, PowerPoint</li>
+            <li>Tinh thần học hỏi, trách nhiệm và làm việc nhóm tốt</li>
+          </ul>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-400 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-6">🧑‍💼 Kinh nghiệm</h2>
+
+          <ul class="list-disc list-inside text-gray-300 space-y-2">
+            <li>Thực hành xây dựng website bán hàng bằng WordPress</li>
+            <li>Tham gia các bài tập và dự án môn học về thiết kế website</li>
+            <li>Quản lý dữ liệu và ứng dụng CNTT trong thực tế</li>
+            <li>Làm việc với cơ sở dữ liệu trong các bài tập học tập</li>
+          </ul>
+        </section>
+
+        <!-- CAREER OBJECTIVE -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-400 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-4">🎯 Mục tiêu nghề nghiệp</h2>
+          <p class="text-gray-300 leading-relaxed">
+            Mục tiêu ngắn hạn là trở thành thực tập sinh IT năng động, có khả năng hỗ trợ
+            tốt cho đội nhóm. Về lâu dài, tôi hướng tới phát triển sự nghiệp trong lĩnh vực
+            phát triển phần mềm và ứng dụng web.
+          </p>
+        </section>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="space-y-8">
+
+        <!-- CONTACT -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-300 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-5">📞 Liên hệ</h2>
+          <ul class="space-y-3 text-gray-300">
+            <li>📧 thaitruongphat021@gmail.com</li>
+            <li>📱 0374 568 980</li>
+            <li>🎂 20/08/2004</li>
+            <li>📍 Cần Thơ, Việt Nam</li>
+          </ul>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-400 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-4">🎓 Học vấn</h2>
+          <p class="font-semibold">Đại học Nam Cần Thơ</p>
+          <p class="text-gray-400">Ngành Công nghệ Thông tin</p>
+          <p class="text-gray-400">2022 – 2026</p>
+        </section>
+
+        <a href="mailto:thaitruongphat021@gmail.com"
+           class="block text-center py-4 rounded-xl font-semibold text-lg
+                  bg-gradient-to-r from-[#e94560] to-[#ff6b6b]
+                  hover:scale-105 transition">
+          💬 Liên hệ ngay
+        </a>
+      </div>
+    </div>
+
+    <footer class="text-center mt-16 text-gray-400">
+      © 2026 • Thái Trường Phát
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>
